@@ -6,6 +6,7 @@ nyankunde,Nyankunde,RDC,Ituri,Nyankunde,health_zone_proxy,1.2810,29.9640,approx_
 goma,Goma,RDC,Nord-Kivu,Goma,city,-1.693314,29.245241,city_centroid,deep_report_2026_05_27,Pole urbain du Nord-Kivu mentionne dans l'extension.
 katwa,Katwa,RDC,Nord-Kivu,Katwa,commune,0.116513,29.371825,commune_centroid,deep_report_2026_05_27,Commune ou zone de Butembo; extension documentee.
 butembo,Butembo,RDC,Nord-Kivu,Butembo,city,0.127752,29.287371,city_centroid,deep_report_2026_05_27,Pole urbain du Nord-Kivu.
+beni,Beni,RDC,Nord-Kivu,Beni,city,0.4942,29.4739,city_centroid,inrb_umie_2026_12_01_snapshot,Ville et zone de sante du Nord-Kivu; foyer majeur en hausse rapide a partir de septembre 2026 (199 cas au 10 sept; 1085 au 27 nov). Coordonnees verifiees (Wikipedia: 0 29 39 N 29 28 26 E).
 bukavu,Bukavu,RDC,Sud-Kivu,Bukavu,city,-2.5167,28.8500,city_centroid,deep_report_2026_05_27,Mentionne comme signal secondaire ou extension selon sources.
 kampala,Kampala,Ouganda,Central Region,Kampala,city,0.315278,32.568611,city_centre_proxy,deep_report_2026_05_27,Cas importes et mesures ougandaises.
 aru,Aru,RDC,Ituri,Aru,border_town,2.861948,30.83124,city_centroid,deep_report_2026_05_27,Point frontalier ou regional potentiel.
